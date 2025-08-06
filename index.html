@@ -1,0 +1,172 @@
+<!-- ====== DARK MODE PORTFOLIO START ====== -->
+<style>
+  body {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    background: #0d1117;
+    color: #c9d1d9;
+  }
+  .container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
+  }
+  /* Header */
+  .header {
+    text-align: center;
+    padding: 40px 20px;
+    background: linear-gradient(135deg, #1f6feb, #1158c7);
+    color: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+  }
+  .header img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid white;
+    margin-bottom: 15px;
+  }
+  .header h1 {
+    margin: 0;
+    font-size: 36px;
+  }
+  .header p {
+    font-size: 18px;
+    margin-top: 5px;
+    opacity: 0.9;
+  }
+  .resume-btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 20px;
+    background: white;
+    color: #1f6feb;
+    font-weight: bold;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: background 0.3s ease, transform 0.2s ease;
+  }
+  .resume-btn:hover {
+    background: #e6e6e6;
+    transform: translateY(-2px);
+  }
+  /* Section titles */
+  h2 {
+    color: #58a6ff;
+    margin-top: 50px;
+    position: relative;
+  }
+  h2::after {
+    content: "";
+    display: block;
+    width: 50px;
+    height: 3px;
+    background: #58a6ff;
+    margin-top: 5px;
+    border-radius: 2px;
+  }
+  /* Cards */
+  .card {
+    background: #161b22;
+    border-radius: 12px;
+    padding: 20px;
+    margin-top: 20px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.4);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  .card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.6);
+  }
+  /* Skills list */
+  .skills {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 10px;
+  }
+  .skill-item {
+    background: #21262d;
+    padding: 10px 15px;
+    border-radius: 8px;
+  }
+  /* Contact links */
+  .contact a {
+    color: #58a6ff;
+    text-decoration: none;
+  }
+  .contact a:hover {
+    text-decoration: underline;
+  }
+</style>
+
+<div class="container">
+
+  <!-- Header -->
+  <div class="header">
+    <img src="ProfileAK.jpg" alt="Akash S.P Photo">
+    <h1>Akash S.P</h1>
+    <p>Full Stack Developer | AI & ML Enthusiast</p>
+    <a class="resume-btn" href="Final-Resume(AK).pdf" target="_blank">📄 View Resume</a>
+  </div>
+
+  <!-- About Me -->
+  <section>
+    <h2>About Me</h2>
+    <div class="card">
+      <p>
+        Hi, I’m Akash — a passionate Full Stack Developer with experience in building scalable web applications and intelligent systems.
+        I enjoy solving complex problems, designing user-friendly interfaces, and turning ideas into real products.
+        I have a strong interest in Artificial Intelligence, Machine Learning, and modern web technologies.
+      </p>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section>
+    <h2>Projects</h2>
+
+    <div class="card">
+      <h3>Smart City Complaint Classifier</h3>
+      <p><strong>Tech:</strong> Flask, Machine Learning, NLP</p>
+      <p>A web application that classifies citizen complaints into categories for efficient municipal handling.</p>
+      <a href="https://github.com/SP-Akash-04/complaint-classifier" target="_blank" style="color:#58a6ff;">View on GitHub</a>
+    </div>
+
+    <div class="card">
+      <h3>To-Do List Application</h3>
+      <p><strong>Tech:</strong> HTML, CSS, JavaScript, Flask</p>
+      <p>Task management tool with add, delete, and mark-as-complete functionality.</p>
+    </div>
+
+    <div class="card">
+      <h3>Hate Speech Detection</h3>
+      <p><strong>Tech:</strong> Python, NLP, Classification Algorithms</p>
+      <p>AI model that detects hate speech in text data with high accuracy.</p>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section>
+    <h2>Skills</h2>
+    <div class="card skills">
+      <div class="skill-item"><strong>Languages:</strong> Python, JavaScript, HTML, CSS, SQL</div>
+      <div class="skill-item"><strong>Frameworks:</strong> Flask, Bootstrap, React (basic)</div>
+      <div class="skill-item"><strong>Tools:</strong> Git, GitHub, MySQL, WordPress</div>
+      <div class="skill-item"><strong>Other:</strong> Data Analysis, Machine Learning, API Integration</div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section>
+    <h2>Contact</h2>
+    <div class="card contact">
+      <p>📧 Email: <a href="mailto:akashpacet004@gmail.com">akashpacet004@gmail.com</a></p>
+      <p>🔗 LinkedIn: <a href="https://linkedin.com/in/akash-sp" target="_blank">linkedin.com/in/akash-sp</a></p>
+      <p>💻 GitHub: <a href="https://github.com/SP-Akash-04" target="_blank">github.com/SP-Akash-04</a></p>
+    </div>
+  </section>
+
+</div>
+<!-- ====== DARK MODE PORTFOLIO END ====== -->
